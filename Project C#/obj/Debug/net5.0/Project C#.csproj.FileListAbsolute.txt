@@ -1,0 +1,15 @@
+C:\Console App\Project C#\Project C# Solution\Project C#\obj\Debug\net5.0\Project C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Console App\Project C#\Project C# Solution\Project C#\obj\Debug\net5.0\Project C#.AssemblyInfoInputs.cache
+C:\Console App\Project C#\Project C# Solution\Project C#\obj\Debug\net5.0\Project C#.AssemblyInfo.cs
+C:\Console App\Project C#\Project C# Solution\Project C#\obj\Debug\net5.0\Project C#.csproj.CoreCompileInputs.cache
+C:\Console App\Project C#\Project C# Solution\Project C#\bin\Debug\net5.0\Project C#.exe
+C:\Console App\Project C#\Project C# Solution\Project C#\bin\Debug\net5.0\Project C#.deps.json
+C:\Console App\Project C#\Project C# Solution\Project C#\bin\Debug\net5.0\Project C#.runtimeconfig.json
+C:\Console App\Project C#\Project C# Solution\Project C#\bin\Debug\net5.0\Project C#.runtimeconfig.dev.json
+C:\Console App\Project C#\Project C# Solution\Project C#\bin\Debug\net5.0\Project C#.dll
+C:\Console App\Project C#\Project C# Solution\Project C#\bin\Debug\net5.0\Project C#.pdb
+C:\Console App\Project C#\Project C# Solution\Project C#\obj\Debug\net5.0\Project C#.dll
+C:\Console App\Project C#\Project C# Solution\Project C#\obj\Debug\net5.0\refint\Project C#.dll
+C:\Console App\Project C#\Project C# Solution\Project C#\obj\Debug\net5.0\Project C#.pdb
+C:\Console App\Project C#\Project C# Solution\Project C#\obj\Debug\net5.0\Project C#.genruntimeconfig.cache
+C:\Console App\Project C#\Project C# Solution\Project C#\obj\Debug\net5.0\ref\Project C#.dll
